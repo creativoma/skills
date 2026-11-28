@@ -12,7 +12,10 @@
     "changeset": "changeset",
     "version": "changeset version && node scripts/sync-plugin-version.mjs",
     "check-plugin-version": "node scripts/sync-plugin-version.mjs --check",
-    "check-frontmatter": "node scripts/check-frontmatter.mjs"
+    "check-frontmatter": "node scripts/check-frontmatter.mjs",
+    "dev": "bun run --cwd web dev",
+    "build": "bun run --cwd web build",
+    "preview": "bun run --cwd web preview"
   },
   "devDependencies": {
     "@changesets/changelog-github": "^0.7.0",
